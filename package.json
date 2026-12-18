@@ -1,0 +1,1 @@
+{"description":"Educational IPv4 subnet calculator: CIDR, network/broadcast, usable hosts, private vs public classification. Runs fully offline.","keywords":["cybersecurity","networking","subnet-calculator","cidr","network-security","javascript"],"license":"MIT","main":"src/subnet.js","name":"subnet-calculator","scripts":{"test":"node --test"},"type":"module","version":"0.1.0"}

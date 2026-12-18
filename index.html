@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subnet Calculator — MH Jubayer</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 720px; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; }
+  input { font-size: 1.1rem; padding: .5rem; width: 16rem; max-width: 100%; }
+  button { font-size: 1.1rem; padding: .5rem 1rem; cursor: pointer; }
+  table { border-collapse: collapse; margin-top: 1rem; width: 100%; }
+  td, th { border: 1px solid #ccc; padding: .4rem .6rem; text-align: left; }
+  td:first-child { font-weight: 600; white-space: nowrap; }
+  .error { color: #b00020; }
+  .note { background: #f4f4f4; padding: .6rem .8rem; border-radius: .4rem; }
+</style>
+</head>
+<body>
+<h1>🛡️ Subnet Calculator</h1>
+<p>IPv4 CIDR maths for network/security study: network, broadcast, usable
+hosts, and whether an address is private, loopback, documentation, or public.
+Runs 100% in your browser — nothing is sent anywhere, and no address is scanned.</p>
+
+<label>IP / prefix
+  <input id="cidr" value="192.168.1.10/24" autocomplete="off" spellcheck="false">
+</label>
+<button id="go">Calculate</button>
+<div id="out"></div>
+
+<p class="note">Try <code>172.16.5.4/12</code> (private), <code>203.0.113.0/31</code>
+(point-to-point), or <code>8.8.8.8/32</code> (single public host).</p>
+
+<p>Built in public by <a href="https://github.com/mhjubayerofficial">MH Jubayer</a>
+while studying Computer Network and Protocol Technology and building a career
+in cybersecurity.</p>
+
+<script type="module" src="./demo.js"></script>
+</body>
+</html>
